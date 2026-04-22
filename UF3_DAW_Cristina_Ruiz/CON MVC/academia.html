@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="academia.css">
+    <title>Academia - UF4</title>
+</head>
+<body>
+
+    <!-- El diseño del CSS solo es valido para pantallas de 1920 X 1080 (no lo he hecho responsive)-->
+    <header> Bienvenido a la academia</header>
+
+    <div class="sectionFormulario">
+            <h2>Formulario de Cursos</h2>
+
+            <form id="formCurso">
+        <!-- Para cambiar el fondo del input he eliminado los onclicks del html ya que sino me cambiana el fondo también-->
+        <label>Código del curso:</label><br>
+        <input type="text" id="codigoCurso"><br>
+        <p id="ayudaCodigo"> solo permite introducir códigos de 9 caracteres: tres letras, tres números, el símbolo “/” y dos números que indiquen el año (ej: DAW001/25) </p>
+
+        <label>Nombre del curso:</label><br>
+        <input type="text" id="nombreCurso"><br>
+        <p id="ayudaNombre"> Solo carácteres alfabéticos con un máximo de 500 letras y un mínimo de 5 </p>
+
+        <button type="submit">Añadir curso</button>
+            </form>
+    </div>
+
+
+    <div class="zonaListado">
+        <h2>Listado de cursos</h2>
+        <div class="controlesListado">
+            <button id="btnMostrarTodos">Mostrar todos</button>
+            <button id="btnOcultarTodos">Ocultar todos</button>
+            <button id="btnMostrarOculto">Mostrar cursos ocultos</button>
+            <div class="contadorCursos">
+            Cursos visibles: <span id="contVisibles">0</span> 
+            Total cursos: <span id="contTotales">0</span>
+            </div>
+            
+        </div>
+
+        <button type="button" id="btnAñadirOcultoFinal">Añadir oculto al final</button>
+
+        <!-- Aquí va el listado de los cursos metidos en el array (código, nombre, ocultar curso y eliminar)-->
+<!--IMPORTANTE EL LISTADO CURSOS TIENE UN SCROLL INVISIBLE AL PRINCIPIO PERO SI SE PONE EL CURSOR ENCIMA APARECE PARA PODER VISUALIZAR TODOS LOS CURSOS-->
+        <div id="listadoCursos"></div>
+
+    
+    </div> <!-- cIERRE DE ZONA LISTADO -->
+    
+<!-- **************** MVC ******************-->
+<script src="JS/modelo.js"></script>
+<script src="JS/vista.js"></script>
+<script src="JS/controlador.js"></script>
+
+</body>
+</html>
