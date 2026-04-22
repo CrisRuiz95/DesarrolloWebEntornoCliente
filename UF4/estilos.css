@@ -1,0 +1,45 @@
+.usuario {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 15px; 
+}
+
+.usuario img {
+    width: 100px;
+    height: 100px;
+    margin-right: 15px;
+}
+
+.par {
+    background-color: rgba(177, 113, 209, 0.563);
+}
+
+.impar {
+    background-color: #90e8d990;
+}
+#btnCargar {
+    background-color: blueviolet;
+    cursor: pointer;
+    width: 8rem;
+    height: 2rem;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+}
+
+h1{
+    color: aquamarine;
+    font-family: fantasy;
+    border: 1px solid black;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+body{
+    background-color: rgb(213, 213, 213);
+    text-align: center;
+}
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
