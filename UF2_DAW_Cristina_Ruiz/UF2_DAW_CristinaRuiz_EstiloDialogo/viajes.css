@@ -1,0 +1,34 @@
+/* PArte 1: Mensaje de Bienvenida */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #810961;
+  margin: 0;
+  padding: 0;
+}
+
+/*CARRUSEL */
+#carrusel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+#destino {
+  background-color: #ffffffd9;
+  border-radius: 15px;
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#imgDestino {
+  width: 1000px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+

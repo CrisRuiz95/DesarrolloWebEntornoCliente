@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="viajes.css">
+    <title>Viajes</title>
+</head>
+<body>
+    <header>
+        <!-- Contruimos nuestro HTML para el primer apartado (el mensaje de bienvenida)-->
+        <!-- Mensaje que cambiará con el nombre del usuario-->
+        <h1 id="mensajeBienvenida">Bienvenido/a a nuestra página de viajes</h1>
+        <!-- Campo de entrada para introducir el nombre-->
+        <p> Introduce tu nombre: </p>
+        <input type="text" id="nombre" required> 
+        <button id="boton">Enviar</button>
+    </header>
+
+    <main>
+        <!-- Seguimos construyendo el HTML para el segundo aparado (el carrusel)-->
+        <section id="carrusel">
+            <button id="anterior"> <img width="100" height="100" src="https://img.icons8.com/ios-filled/100/left.png" alt="left"/> </button>
+                <div id="destino"> 
+                    <img id="imgDestino" src="" alt="">
+                    <h1 id="nombreDestino"></h1>
+                    <p id="precioDestino"></p>
+                    <p id="contadorDestino"></p>
+                </div>
+            <button id="siguiente"> <img width="100" height="100" src="https://img.icons8.com/ios-filled/100/right--v1.png" alt="right--v1"/> </button>
+        </section>
+
+    <!-- Ahora vamos a programar para el punto 3 y 4: número de visitas y sorteo-->
+    <p id="contadorVisitas"></p>
+    <p id="resultadoSorteo"></p>
+
+    </main>
+
+    
+
+    
+<!-- Enlazamos con nuestro JS-->
+    <script src="viajes.js"> </script>
+</body>
+</html>

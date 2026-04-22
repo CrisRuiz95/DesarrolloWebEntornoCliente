@@ -1,0 +1,104 @@
+/* PArte 1: Mensaje de Bienvenida */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #810961;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  margin: 10vh 70vh ;
+  background-color: #ffffffd9;
+  align-items: center;
+  border-radius: 15px;
+  padding: 2rem 3rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 500px;
+}
+
+#mensajeBienvenida, h1 {
+  color: #b36396;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+input[type="text"] {
+  width: 80%;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+button {
+  margin-top: 1.2rem;
+  padding: 0.7rem 1.5rem;
+  background-color: #830bae;
+  color: white;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d480b9;
+  transform: scale(1.05);
+}
+
+/*CARRUSEL */
+#carrusel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+#destino {
+  background-color: #ffffffd9;
+  border-radius: 15px;
+  padding: 1rem 2rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#imgDestino {
+  width: 1000px;
+  height: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+
+/*SORTEO Y CONTADOR */
+
+
+#contadorVisitas {
+  margin: 2rem auto;
+  padding: .6rem .9rem;
+  max-width: 680px;
+  background: #f8fafc;              
+  border: 1px solid #ddb4e0;        
+  border-radius: .75rem;
+  color: #9e2dc7;     
+  font-weight: bold;           
+  text-align: center;
+}
+
+#resultadoSorteo {
+  margin: 1rem auto 4rem;
+  padding: 1rem;
+  max-width: 680px;
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  text-align: center;
+  font-weight: 600;
+}
+
